@@ -1,0 +1,2 @@
+# KDPBookCoverGenerator
+Cover generating engine
